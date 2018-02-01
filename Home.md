@@ -24,11 +24,7 @@ Change the sound card's volumes
 ```
 alsamixer -D hw:0
 ```
-To support multiple applications to record and play simultaneously, try:
-```
-wget https://github.com/respeaker/seeed-voicecard/raw/master/asound.conf
-sudo cp asound.conf /etc/asound.conf
-```
+To support multiple applications to record and play simultaneously, try alsa dmix plugins.
 The used ALSA plugins in the configuration are asym, dmix, dsnoop and plug. Now you can use arecord and audacity to record at the some time.
 If you can't record or play, try to change the value of `ipc_key` to another value.
 
