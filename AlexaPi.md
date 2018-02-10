@@ -120,7 +120,7 @@ voice_confirm: true
 ```
 You will heard "hello" voice in system restart time.
 ```
-reboot 
+pi@raspberrypi:~/seeed-voicecard $ sudo reboot -f
 ```
 
 #### check your AlexaPi status
