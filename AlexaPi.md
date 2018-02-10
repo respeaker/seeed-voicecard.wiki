@@ -14,6 +14,7 @@ Created symlink /etc/systemd/system/sysinit.target.wants/seeed-voicecard.service
 Please reboot your raspberry pi to apply all settings
 Enjoy!
 ------------------------------------------------------
+pi@raspberrypi:~/seeed-voicecard $ sudo reboot -f
 ```
 #### check the voicecard works fine
 
